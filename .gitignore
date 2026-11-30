@@ -7,4 +7,6 @@ __pycache__/
 # Respaldos y archivos generados por los notebooks
 .ipynb_checkpoints/
 submission_*.csv
-real_vs_predicho_lineal.png
+
+# Configuración del IDE
+.idea/

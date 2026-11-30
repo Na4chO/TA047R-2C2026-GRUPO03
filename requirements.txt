@@ -7,3 +7,9 @@ xgboost>=3.0
 graphviz
 jupyter
 nltk
+joblib
+torch
+transformers
+datasets
+tensorflow
+keras
