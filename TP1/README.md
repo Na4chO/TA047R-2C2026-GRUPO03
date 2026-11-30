@@ -14,17 +14,17 @@ Cátedra Rodríguez - Villanueva · 2do Cuatrimestre 2026 · Grupo 03
 
 ## Informe
 
-[Acceder al informe del proyecto](./TA047R_TP1_GRUPO03_REPORTE.pdf)
+[Acceder al informe del proyecto](TA047R_TP1_GRUPO03_REPORTE.pdf)
 
 ## Notebooks
 
-* [TA047R_TP1_GRUPO03_ENTREGA_EJ1](./notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ1.ipynb): análisis exploratorio de los datasets de Rebrickable (LEGO), cuatro preguntas de investigación y agrupamiento con K-Means.
-* [TA047R_TP1_GRUPO03_ENTREGA_EJ2](./notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ2.ipynb): modelos de regresión sobre publicaciones de AirBnB en Milán (regresión lineal múltiple y Random Forest).
-* [TA047R_TP1_GRUPO03_ENTREGA_EJ3](./notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ3.ipynb): clasificación de cancelaciones de reservas de hotel para la competencia de Kaggle (árbol de decisión, Random Forest, XGBoost y ensambles Voting y Stacking).
+* [TA047R_TP1_GRUPO03_ENTREGA_EJ1](notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ1.ipynb): análisis exploratorio de los datasets de Rebrickable (LEGO), cuatro preguntas de investigación y agrupamiento con K-Means.
+* [TA047R_TP1_GRUPO03_ENTREGA_EJ2](notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ2.ipynb): modelos de regresión sobre publicaciones de AirBnB en Milán (regresión lineal múltiple y Random Forest).
+* [TA047R_TP1_GRUPO03_ENTREGA_EJ3](notebooks/TA047R_TP1_GRUPO03_ENTREGA_EJ3.ipynb): clasificación de cancelaciones de reservas de hotel para la competencia de Kaggle (árbol de decisión, Random Forest, XGBoost y ensambles Voting y Stacking).
 
 ## Cómo ejecutar el proyecto
 
-Los datos ya están incluidos en `datasets/`. No hace falta usar Google Drive
+Los datos ya están incluidos en `../datasets`. No hace falta usar Google Drive
 ni descomprimir los archivos `.gz`. Mantener `datasets/` y `notebooks/` dentro
 de la misma carpeta del proyecto.
 
@@ -61,7 +61,7 @@ python -m pip install -r requirements.txt
 Las dependencias se instalan dentro de `.venv`.
 
 Para generar el gráfico del árbol de XGBoost del ejercicio 3, instalar también
-Graphviz en el sistema. El ejecutable `dot` no se instala con `requirements.txt`.
+Graphviz en el sistema. El ejecutable `dot` no se instala con `../requirements.txt`.
 En Ubuntu o Debian:
 
 ```bash
@@ -91,7 +91,7 @@ Jupyter durante la ejecución.
 
 ### 4. Ejecutar un notebook
 
-1. En la página de Jupyter, entrar a `notebooks/` y abrir el ejercicio deseado.
+1. En la página de Jupyter, entrar a `../TP2/notebooks` y abrir el ejercicio deseado.
 2. Elegir **Kernel → Restart Kernel and Run All Cells…** para ejecutarlo desde cero.
    En la interfaz clásica, usar **Kernel → Restart & Run All**.
 3. Esperar a que termine: `[*]` indica que una celda se está ejecutando o está
@@ -121,12 +121,12 @@ En Windows, activar con `.\.venv\Scripts\Activate.ps1` y ejecutar
 ### Usar VS Code
 
 Abrir la carpeta del proyecto e instalar las extensiones Python y Jupyter.
-Abrir un archivo de `notebooks/`, elegir **Select Kernel** y seleccionar el
+Abrir un archivo de `../TP2/notebooks`, elegir **Select Kernel** y seleccionar el
 entorno `.venv`. Usar **Run All** para ejecutar todas las celdas.
 
 ### Archivos que se generan
 
-Los archivos se guardan en el directorio de ejecución (normalmente `notebooks/`
+Los archivos se guardan en el directorio de ejecución (normalmente `../TP2/notebooks`
 al abrirlos desde Jupyter):
 
 * `.ipynb_checkpoints/`: respaldos automáticos de Jupyter.
@@ -136,7 +136,7 @@ al abrirlos desde Jupyter):
 
 Estos archivos se excluyen de Git. Los PNG y CSV se pueden borrar y regenerar
 al ejecutar sus celdas. Los modelos se entrenan en memoria; no se guardan
-modelos entrenados en una carpeta `modelos/`.
+modelos entrenados en una carpeta `../TP2/modelos`.
 
 ### Problemas frecuentes
 
@@ -144,8 +144,8 @@ modelos entrenados en una carpeta `modelos/`.
   mostrarlos, ejecutar `%matplotlib inline` en una celda antes de los gráficos.
 * **`ModuleNotFoundError`:** comprobar que el kernel usa `.venv` y ejecutar
   `python -m pip install -r requirements.txt` con el entorno activado.
-* **No se encuentra `datasets/`:** abrir el proyecto completo y ejecutar desde
-  su raíz o desde `notebooks/`, conservando las carpetas de datos.
+* **No se encuentra `../datasets`:** abrir el proyecto completo y ejecutar desde
+  su raíz o desde `../TP2/notebooks`, conservando las carpetas de datos.
 * **No se dibuja el árbol de XGBoost:** instalar Graphviz en el sistema;
   en Ubuntu, `sudo apt install graphviz`. El paquete `graphviz` de Python
   no instala el ejecutable `dot`. Si falta, el notebook omite ese árbol y
@@ -153,9 +153,9 @@ modelos entrenados en una carpeta `modelos/`.
 
 ## Datos
 
-* `datasets/ej1/`: archivos CSV de Rebrickable (LEGO); `inventory_parts.csv.gz` se lee directamente comprimido (Se tuvo que comprimir por restricciones de espacio de GitHub).
-* `datasets/ej2/`: `listings.csv.gz` y `tpl_metrofermate.csv`.
-* `datasets/ej3/`: `hotels_train.csv` y `hotels_test.csv`.
+* `datasets/ej1`: archivos CSV de Rebrickable (LEGO); `inventory_parts.csv.gz` se lee directamente comprimido (Se tuvo que comprimir por restricciones de espacio de GitHub).
+* `datasets/ej2`: `listings.csv.gz` y `tpl_metrofermate.csv`.
+* `datasets/ej3`: `hotels_train.csv` y `hotels_test.csv`.
 
 Las estaciones de metro provienen del [portal de datos abiertos del Comune di Milano](https://dati.comune.milano.it/dataset/ds535_atm-fermate-linee-metropolitane/resource/0f4d4d05-b379-45a4-9a10-412a34708484)
 (licencia CC BY 4.0). Se incluye una copia local para ejecutar sin descargar datos.
